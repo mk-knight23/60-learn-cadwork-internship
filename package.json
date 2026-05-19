@@ -44,7 +44,7 @@
     "@angular/cli": "^21.1.1",
     "@angular/compiler-cli": "^21.1.0",
     "autoprefixer": "^10.4.20",
-    "jsdom": "^27.1.0",
+    "jsdom": "^29.1.1",
     "playwright": "^1.58.2",
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.17",
